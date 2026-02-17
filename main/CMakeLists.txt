@@ -1,0 +1,22 @@
+idf_component_register(
+    SRCS 
+        "main.c"
+        "system_init.c"
+        "gpio_init.c"
+        "uart_init.c"
+        "lora_task.c"
+        "wifi_task.c"
+        "server_task.c"
+        "button_task.c"
+        "storage.c"
+        "dns_server.c"
+        "state_manager.c"
+    INCLUDE_DIRS "."
+    REQUIRES 
+        nvs_flash
+        esp_wifi
+        esp_netif
+        esp_http_client
+        driver
+        esp_http_server
+)

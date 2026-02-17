@@ -1,0 +1,2732 @@
+Command: C:\Espressif\tools\python\v5.5.2\venv\Scripts\python.exe C:\esp\v5.5.2\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\ESP32_FreeRtos_Lora\esp32_lora_valve-main\build\esp32_lora_valve.elf C:\ESP32_FreeRtos_Lora\esp32_lora_valve-main\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.2\venv\Scripts\python.exe' 'C:\esp\v5.5.2\esp-idf\tools\idf.py'
+_REO_V2))
+waiting for download
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x3 (DOWNLOAD_BOOT(UART0/UART1/SDIO_REI_REO_V2))
+waiting for download
+x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:5256
+load:0x40078000,len:15388
+ho 0 tail 12 room 4
+load:0x40080400,len:3460
+entry 0x400805c8
+[0;32mI (380) cpu_start: Multicore app[0m
+[0;32mI (389) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (389) cpu_start: Pro cpu start user code[0m
+[0;32mI (389) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (391) app_init: Application information:[0m
+[0;32mI (394) app_init: Project name:     esp32_lora_valve[0m
+[0;32mI (399) app_init: App version:      1[0m
+[0;32mI (403) app_init: Compile time:     Feb 17 2026 09:36:51[0m
+[0;32mI (408) app_init: ELF file SHA256:  2ff649f03...[0m
+[0;32mI (412) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (416) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (420) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (424) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (428) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (434) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFB97F0 len 00026810 (154 KiB): DRAM[0m
+[0;32mI (445) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (456) heap_init: At 400996E0 len 00006920 (26 KiB): IRAM[0m
+[0;32mI (462) spi_flash: detected chip: generic[0m
+[0;32mI (464) spi_flash: flash io: dio[0m
+[0;32mI (468) main_task: Started on CPU0[0m
+[0;32mI (471) main_task: Calling app_main()[0m
+[0;32mI (473) MAIN: ESP32 LoRa Valve Control System - ESP-IDF v5.x[0m
+[0;32mI (478) MAIN: System initializing...[0m
+[0;32mI (482) SYS_INIT: System init start[0m
+[0;32mI (508) STATE_MGR: State manager initialized[0m
+[0;32mI (509) SYS_INIT: Device config loaded[0m
+[0;33mW (509) SYS_INIT: No slave ID found: setup required via AP/web UI[0m
+[0;32mI (511) GPIO_INIT: GPIO initialized[0m
+[0;32mI (515) UART_INIT: UART initialized: TX=17, RX=16, BAUD=9600[0m
+[0;32mI (519) SYS_INIT: System init done[0m
+[0;32mI (523) MAIN: Creating FreeRTOS tasks...[0m
+[0;32mI (526) BUTTON_TASK: Button task started[0m
+[0;32mI (527) LORA_TASK: LoRa RX task started[0m
+[0;32mI (527) LORA_TASK: LoRa TX task started[0m
+[0;32mI (532) SERVER_TASK: Server task started[0m
+[0;32mI (533) wifi:wifi driver task: 3ffca484, prio:23, stack:6656, core=0[0m
+[0;32mI (560) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (560) wifi:wifi certification version: v7.0[0m
+[0;32mI (561) wifi:config NVS flash: enabled[0m
+[0;32mI (561) wifi:config nano formatting: disabled[0m
+[0;32mI (565) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (570) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (574) wifi:Init management short buffer num: 32[0m
+[0;32mI (578) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (582) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (586) wifi:Init static rx buffer num: 10[0m
+[0;32mI (590) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (595) wifi_init: rx ba win: 6[0m
+[0;32mI (597) wifi_init: accept mbox: 6[0m
+[0;32mI (600) wifi_init: tcpip mbox: 32[0m
+[0;32mI (603) wifi_init: udp mbox: 6[0m
+[0;32mI (606) wifi_init: tcp mbox: 6[0m
+[0;32mI (608) wifi_init: tcp tx win: 5760[0m
+[0;32mI (612) wifi_init: tcp rx win: 5760[0m
+[0;32mI (615) wifi_init: tcp mss: 1440[0m
+[0;32mI (618) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (621) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (625) WIFI_TASK: Saved WiFi present but device needs setup — starting AP+STA for web setup: SMART SOS[0m
+[0;32mI (640) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (714) wifi:mode : sta (10:06:1c:b5:30:ec) + softAP (10:06:1c:b5:30:ed)[0m
+[0;32mI (715) wifi:enable tsf[0m
+[0;32mI (719) wifi:Total power save buffer number: 16[0m
+[0;32mI (719) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (721) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (533) MAIN: All tasks created[0m
+[0;32mI (727) WIFI: WiFi started, connecting...[0m
+[0;32mI (735) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (741) wifi:ap channel adjust o:1,1 n:11,2[0m
+[0;32mI (743) wifi:new:<11,0>, old:<1,1>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (751) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (757) DNS: DNS captive portal started[0m
+[0;32mI (762) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (765) WIFI_TASK: Captive portal ready at 192.168.4.1[0m
+[0;32mI (769) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (815) wifi:connected with New Qbitronics_EXT, aid = 2, channel 11, BW20, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (816) wifi:security: WPA2-PSK, phy: bgn, rssi: -65[0m
+[0;32mI (820) wifi:pm start, type: 1[0m
+
+[0;32mI (821) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (849) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2981) esp_netif_handlers: sta ip: 192.168.29.119, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (2982) WIFI: Got IP: 192.168.29.119[0m
+[0;33mW (5541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (5734) MAIN: Checking internet connectivity...[0m
+[0;32mI (6550) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (6551) wifi:station: c6:c4:8c:a4:f1:e7 join, AID=1, bgn, 20[0m
+[0;32mI (6617) wifi:<ba-add>idx:2 (ifx:1, c6:c4:8c:a4:f1:e7), tid:0, ssn:0, winSize:64[0m
+[0;32mI (6907) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;32mI (6915) wifi:<ba-add>idx:0 (ifx:0, ec:75:0c:8d:26:4a), tid:0, ssn:3, winSize:64[0m
+[0;33mW (7603) httpd_uri: httpd_uri: URI '/mtuprobe' not found[0m
+[0;33mW (7603) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (8734) MAIN: No slave ID configured[0m
+[0;32mI (8735) MAIN: System running[0m
+[0;33mW (9686) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (9687) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (10541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (15541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (20541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (25541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (30541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (35541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (40541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (45541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (50541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (55541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (60541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (65541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (70541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (75541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (80541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (85541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (90541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (95541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (100541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (105541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (110541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (115541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (120541) SERVER_TASK: Waiting for internet / IDs...[0m
+����������������������������������������������������������������for internet / IDs...
+[0;33mW (130541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (135541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (140541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (145541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (150541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (152385) STORAGE: Parameters saved[0m
+[0;33mW (155543) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (160544) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (165544) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (169847) wifi:station: c6:c4:8c:a4:f1:e7 leave, AID = 1, reason = 2, bss_flags is 691299, bss:0x3ffd8350[0m
+[0;32mI (169848) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (169854) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (169857) wifi:new:<11,2>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (169866) wifi:mode : sta (10:06:1c:b5:30:ec)[0m
+[0;33mW (169873) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;33mW (169879) httpd_txrx: httpd_sock_err: error in send : 113[0m
+[0;33mW (170544) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (171884) wifi:state: run -> init (0x0)[0m
+[0;32mI (171887) wifi:pm stop, total sleep time: 153327397 us / 171066191 us[0m
+
+[0;32mI (171888) wifi:<ba-del>idx:0, tid:0[0m
+[0;32mI (171888) wifi:new:<11,0>, old:<11,2>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (171898) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (171926) wifi:flush txq[0m
+[0;32mI (171926) wifi:stop sw txq[0m
+[0;32mI (171926) wifi:lmac stop hw txq[0m
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:5256
+load:0x40078000,len:15388
+ho 0 tail 12 room 4
+load:0x40080400,len:3460
+entry 0x400805c8
+[0;32mI (380) cpu_start: Multicore app[0m
+[0;32mI (388) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (388) cpu_start: Pro cpu start user code[0m
+[0;32mI (388) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (390) app_init: Application information:[0m
+[0;32mI (394) app_init: Project name:     esp32_lora_valve[0m
+[0;32mI (399) app_init: App version:      1[0m
+[0;32mI (402) app_init: Compile time:     Feb 17 2026 09:36:51[0m
+[0;32mI (407) app_init: ELF file SHA256:  2ff649f03...[0m
+[0;32mI (411) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (416) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (420) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (424) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (428) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (434) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFB97F0 len 00026810 (154 KiB): DRAM[0m
+[0;32mI (444) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (455) heap_init: At 400996E0 len 00006920 (26 KiB): IRAM[0m
+[0;32mI (462) spi_flash: detected chip: generic[0m
+[0;32mI (464) spi_flash: flash io: dio[0m
+[0;32mI (468) main_task: Started on CPU0[0m
+[0;32mI (471) main_task: Calling app_main()[0m
+[0;32mI (473) MAIN: ESP32 LoRa Valve Control System - ESP-IDF v5.x[0m
+[0;32mI (478) MAIN: System initializing...[0m
+[0;32mI (482) SYS_INIT: System init start[0m
+[0;32mI (510) STATE_MGR: State manager initialized[0m
+[0;32mI (512) SYS_INIT: Device config loaded[0m
+[0;32mI (513) GPIO_INIT: GPIO initialized[0m
+[0;32mI (514) UART_INIT: UART initialized: TX=17, RX=16, BAUD=9600[0m
+[0;32mI (515) SYS_INIT: System init done[0m
+[0;32mI (521) MAIN: Creating FreeRTOS tasks...[0m
+[0;32mI (522) BUTTON_TASK: Button task started[0m
+[0;32mI (523) LORA_TASK: LoRa RX task started[0m
+[0;32mI (523) LORA_TASK: LoRa TX task started[0m
+[0;32mI (528) SERVER_TASK: Server task started[0m
+[0;32mI (529) wifi:wifi driver task: 3ffca484, prio:23, stack:6656, core=0[0m
+[0;32mI (556) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (556) wifi:wifi certification version: v7.0[0m
+[0;32mI (556) wifi:config NVS flash: enabled[0m
+[0;32mI (556) wifi:config nano formatting: disabled[0m
+[0;32mI (561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (566) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (570) wifi:Init management short buffer num: 32[0m
+[0;32mI (574) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (578) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (582) wifi:Init static rx buffer num: 10[0m
+[0;32mI (586) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (591) wifi_init: rx ba win: 6[0m
+[0;32mI (593) wifi_init: accept mbox: 6[0m
+[0;32mI (596) wifi_init: tcpip mbox: 32[0m
+[0;32mI (599) wifi_init: udp mbox: 6[0m
+[0;32mI (601) wifi_init: tcp mbox: 6[0m
+[0;32mI (604) wifi_init: tcp tx win: 5760[0m
+[0;32mI (607) wifi_init: tcp rx win: 5760[0m
+[0;32mI (611) wifi_init: tcp mss: 1440[0m
+[0;32mI (614) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (617) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (621) WIFI_TASK: Found saved WiFi credentials, connecting to: New Qbitronics_EXT[0m
+[0;32mI (629) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (706) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (528) MAIN: All tasks created[0m
+[0;32mI (720) wifi:mode : sta (10:06:1c:b5:30:ec)[0m
+[0;32mI (721) wifi:enable tsf[0m
+[0;32mI (724) WIFI: WiFi started, connecting...[0m
+[0;32mI (739) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (740) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (752) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (758) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (805) wifi:connected with New Qbitronics_EXT, aid = 2, channel 11, BW20, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (806) wifi:security: WPA2-PSK, phy: bgn, rssi: -75[0m
+[0;32mI (811) wifi:pm start, type: 1[0m
+
+[0;32mI (811) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (848) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2262) esp_netif_handlers: sta ip: 192.168.29.119, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (2263) WIFI: Got IP: 192.168.29.119[0m
+[0;32mI (5465) wifi:<ba-add>idx:0 (ifx:0, ec:75:0c:8d:26:4a), tid:0, ssn:3, winSize:64[0m
+[0;32mI (5536) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (5536) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (5536) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (5537) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (5708) MAIN: Checking internet connectivity...[0m
+[0;32mI (5983) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0*
+</body>
+</html>
+[0;32mI (5984) SERVER_TASK: Extracted command: 1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0[0m
+[0;32mI (5991) SERVER_TASK: LoRa command queued: $M*A*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0#[0m
+[0;32mI (6033) LORA_TASK: Transmitting: $M*A*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0#[0m
+[0;32mI (7499) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (7499) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (7499) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (7500) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (7552) wifi:<ba-add>idx:1 (ifx:0, ec:75:0c:8d:26:4a), tid:1, ssn:1, winSize:64[0m
+[0;32mI (7595) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (7596) SERVER_TASK: Extracted command: 1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (7602) SERVER_TASK: LoRa command queued: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (7634) LORA_TASK: Transmitting: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (8794) SERVER_TASK: HTTP GET Status = 200[0m
+[0;32mI (8796) MAIN: Internet check: OK[0m
+[0;32mI (8797) MAIN: System running[0m
+[0;32mI (12111) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (12111) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (12111) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (12112) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (12191) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0*
+</body>
+</html>
+[0;32mI (12192) SERVER_TASK: Extracted command: 1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0[0m
+[0;32mI (12199) SERVER_TASK: LoRa command queued: $M*A*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0#[0m
+[0;32mI (12235) LORA_TASK: Transmitting: $M*A*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0#[0m
+[0;32mI (13707) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (13707) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (13707) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (13708) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (13792) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (13794) SERVER_TASK: Extracted command: 1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (13800) SERVER_TASK: LoRa command queued: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (13836) LORA_TASK: Transmitting: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (18308) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (18308) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (18308) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (18309) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (18399) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0*
+</body>
+</html>
+[0;32mI (18400) SERVER_TASK: Extracted command: 1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0[0m
+[0;32mI (18407) SERVER_TASK: LoRa command queued: $M*A*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0#[0m
+[0;32mI (18437) LORA_TASK: Transmitting: $M*A*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0#[0m
+[0;32mI (19915) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (19915) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (19915) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (19916) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (19994) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (19994) SERVER_TASK: Extracted command: 1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (20002) SERVER_TASK: LoRa command queued: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (20038) LORA_TASK: Transmitting: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (24510) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (24510) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (24510) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (24511) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (24582) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0*
+</body>
+</html>
+[0;32mI (24583) SERVER_TASK: Extracted command: 1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0[0m
+[0;32mI (24590) SERVER_TASK: LoRa command queued: $M*A*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0#[0m
+[0;32mI (24639) LORA_TASK: Transmitting: $M*A*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0#[0m
+[0;32mI (26098) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (26098) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (26098) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (26099) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (26175) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (26176) SERVER_TASK: Extracted command: 1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (26183) SERVER_TASK: LoRa command queued: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (26190) LORA_TASK: Transmitting: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (30691) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (30691) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (30691) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (30692) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (30854) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0*
+</body>
+</html>
+[0;32mI (30855) SERVER_TASK: Extracted command: 1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0[0m
+[0;32mI (30862) SERVER_TASK: LoRa command queued: $M*A*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0#[0m
+[0;32mI (30899) LORA_TASK: Transmitting: $M*A*1*0*0*02:00:00*2*0*3*1*4*1*5*1*6*1*7*0*8*0#[0m
+[0;32mI (32370) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (32370) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (32370) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (32371) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (32540) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (32541) SERVER_TASK: Extracted command: 1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (32548) SERVER_TASK: LoRa command queued: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (32550) LORA_TASK: Transmitting: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (37056) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (37056) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (37056) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (37057) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (37151) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*0*8*0*
+</body>
+</html>
+[0;32mI (37152) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*0*8*0[0m
+[0;32mI (37159) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*0*8*0#[0m
+[0;32mI (37163) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*0*8*0#[0m
+[0;32mI (38667) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (38667) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (38667) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (38668) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (38748) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (38749) SERVER_TASK: Extracted command: 1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (38756) SERVER_TASK: LoRa command queued: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (38775) LORA_TASK: Transmitting: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (43264) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (43264) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (43264) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (43265) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (43345) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (43348) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (43355) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (43376) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (44863) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (44863) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (44863) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (44864) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (44942) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (44943) SERVER_TASK: Extracted command: 1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (44950) SERVER_TASK: LoRa command queued: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (44977) LORA_TASK: Transmitting: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (49458) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (49458) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (49458) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (49459) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (49643) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (49644) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (49651) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (49678) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (51159) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (51159) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (51159) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (51160) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (51245) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (51246) SERVER_TASK: Extracted command: 1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (51253) SERVER_TASK: LoRa command queued: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (51279) LORA_TASK: Transmitting: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (55761) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (55761) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (55761) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (55762) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (55856) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (55857) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (55864) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (55880) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (57372) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (57372) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (57372) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (57373) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (57501) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (57502) SERVER_TASK: Extracted command: 1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (57509) SERVER_TASK: LoRa command queued: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (57531) LORA_TASK: Transmitting: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (62017) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (62017) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (62017) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (62018) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (62301) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (62302) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (62309) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (62332) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (63817) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (63817) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (63817) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (63818) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (63904) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (63904) SERVER_TASK: Extracted command: 1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (63911) SERVER_TASK: LoRa command queued: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (63933) LORA_TASK: Transmitting: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (68419) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (68419) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (68419) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (68420) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (68551) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (68552) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (68559) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (68584) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (70067) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (70067) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (70067) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (70068) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (70158) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (70159) SERVER_TASK: Extracted command: 1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (70166) SERVER_TASK: LoRa command queued: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (70185) LORA_TASK: Transmitting: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (74674) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (74674) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (74674) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (74675) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (74786) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (74786) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (74794) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (74836) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (76302) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (76302) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (76302) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (76303) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (76397) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (76398) SERVER_TASK: Extracted command: 1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (76405) SERVER_TASK: LoRa command queued: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (76437) LORA_TASK: Transmitting: $M*B*1*0*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (80913) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (80913) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (80913) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (80914) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (81013) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (81013) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (81020) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (81038) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (82528) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (82528) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (82528) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (82529) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (82646) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (82647) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (82654) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (82689) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*0*3*0*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (87162) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (87162) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (87162) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (87163) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (87242) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (87243) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (87250) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (87291) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (88758) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (88758) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (88758) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (88759) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (88983) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*0*5*0*6*0*7*0*8*0*
+</body>
+</html>
+[0;32mI (88984) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*0*5*0*6*0*7*0*8*0[0m
+[0;32mI (88991) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (88992) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*0*5*0*6*0*7*0*8*0#[0m
+[0;32mI (93499) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (93499) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (93499) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (93500) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (93598) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (93599) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (93606) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (93606) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (95114) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (95114) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (95114) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (95115) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (95191) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*0*
+</body>
+</html>
+[0;32mI (95192) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*0[0m
+[0;32mI (95199) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*0#[0m
+[0;32mI (95222) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*0#[0m
+[0;32mI (99707) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (99707) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (99707) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (99708) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (99798) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (99799) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (99806) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (99823) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (101314) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (101314) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (101314) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (101315) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (101399) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (101400) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (101407) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (101424) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (105915) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (105915) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (105915) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (105916) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (105998) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (105999) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (106006) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (106025) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (107514) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (107514) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (107514) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (107515) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (107605) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (107606) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (107613) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (107626) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (112122) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (112122) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (112122) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (112123) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (112202) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (112202) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (112210) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (112229) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (113718) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (113718) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (113718) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (113719) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (113801) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (113801) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (113809) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (113830) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (118317) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (118317) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (118317) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (118318) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (118405) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (118406) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (118413) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (118431) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (119921) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (119921) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (119921) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (119922) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (120003) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (120003) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (120011) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (120032) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (124519) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (124519) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (124519) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (124520) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (124604) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (124605) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (124612) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (124633) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (126120) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (126120) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (126120) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (126121) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (126205) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (126206) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (126213) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (126234) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (130721) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (130721) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (130721) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (130722) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (131016) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (131016) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (131024) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (131035) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (132532) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (132532) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (132532) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (132533) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (132614) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (132614) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (132622) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (132639) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (137130) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (137130) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (137130) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (137131) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (137227) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (137228) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (137235) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (137240) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (138743) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (138743) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (138743) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (138744) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (138826) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (138827) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (138834) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (138851) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (143342) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (143342) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (143342) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (143343) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (143435) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (143436) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (143443) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (143452) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (144951) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (144951) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (144951) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (144952) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (145351) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (145353) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (145360) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (145409) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (149868) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (149868) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (149868) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (149869) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (150092) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (150093) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (150100) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (150110) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (151609) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (151609) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (151609) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (151610) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (151851) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (151852) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (151859) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (151866) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (156367) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (156367) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (156367) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (156368) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (156655) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (156656) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (156663) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (156675) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (158171) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (158171) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (158171) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (158172) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (158303) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (158304) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (158311) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (158329) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (162819) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (162819) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (162819) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (162820) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (162915) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (162916) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (162923) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (162930) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (164431) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (164431) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (164431) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (164432) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (164531) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (164532) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (164539) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (164539) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (169047) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (169047) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (169047) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (169048) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (169132) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (169133) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (169140) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (169155) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (170648) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (170648) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (170648) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (170649) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (170867) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (170867) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (170875) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (170906) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (175383) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (175383) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (175383) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (175384) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (175616) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (175616) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (175624) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (175657) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (177132) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (177132) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (177132) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (177133) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (177929) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (177930) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (177938) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (177958) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (182446) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (182446) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (182446) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (182447) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (182768) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (182769) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (182776) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (182809) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (184285) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (184285) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (184285) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (184286) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (184387) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (184388) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (184395) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (184410) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (188903) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (188903) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (188903) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (188904) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (188988) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (188989) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (188996) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (189011) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (190504) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (190504) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (190504) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (190505) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (190612) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (190613) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (190620) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (190662) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (195129) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (195129) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (195129) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (195130) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (195218) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (195219) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (195226) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (195263) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (196734) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (196734) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (196734) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (196735) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (196809) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (196810) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (196817) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (196864) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (201325) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (201325) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (201325) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (201326) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (201423) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (201424) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (201431) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (201465) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (202939) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (202939) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (202939) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (202940) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (203048) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (203048) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (203056) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (203066) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (207564) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (207564) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (207564) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (207565) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (207860) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (207860) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (207868) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (207872) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (209376) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (209376) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (209376) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (209377) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (209479) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (209480) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (209487) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (209533) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (213995) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (213995) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (213995) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (213996) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (214088) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (214089) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (214096) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (214134) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (215605) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (215605) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (215605) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (215606) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (215702) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (215703) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (215710) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (215735) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (220218) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (220218) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (220218) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (220219) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (220491) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (220492) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (220499) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (220536) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (222007) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (222007) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (222007) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (222008) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (222088) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (222089) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (222096) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (222137) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:5256
+load:0x40078000,len:15388
+ho 0 tail 12 room 4
+load:0x40080400,len:3460
+entry 0x400805c8
+[0;32mI (380) cpu_start: Multicore app[0m
+[0;32mI (388) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (389) cpu_start: Pro cpu start user code[0m
+[0;32mI (389) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (391) app_init: Application information:[0m
+[0;32mI (394) app_init: Project name:     esp32_lora_valve[0m
+[0;32mI (399) app_init: App version:      1[0m
+[0;32mI (402) app_init: Compile time:     Feb 17 2026 09:36:51[0m
+[0;32mI (407) app_init: ELF file SHA256:  2ff649f03...[0m
+[0;32mI (412) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (416) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (420) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (424) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (428) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (434) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFB97F0 len 00026810 (154 KiB): DRAM[0m
+[0;32mI (445) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (455) heap_init: At 400996E0 len 00006920 (26 KiB): IRAM[0m
+[0;32mI (462) spi_flash: detected chip: generic[0m
+[0;32mI (464) spi_flash: flash io: dio[0m
+[0;32mI (468) main_task: Started on CPU0[0m
+[0;32mI (471) main_task: Calling app_main()[0m
+[0;32mI (473) MAIN: ESP32 LoRa Valve Control System - ESP-IDF v5.x[0m
+[0;32mI (478) MAIN: System initializing...[0m
+[0;32mI (482) SYS_INIT: System init start[0m
+[0;32mI (510) STATE_MGR: State manager initialized[0m
+[0;32mI (512) SYS_INIT: Device config loaded[0m
+[0;32mI (513) GPIO_INIT: GPIO initialized[0m
+[0;32mI (515) UART_INIT: UART initialized: TX=17, RX=16, BAUD=9600[0m
+[0;32mI (515) SYS_INIT: System init done[0m
+[0;32mI (521) MAIN: Creating FreeRTOS tasks...[0m
+[0;32mI (522) BUTTON_TASK: Button task started[0m
+[0;32mI (523) LORA_TASK: LoRa RX task started[0m
+[0;32mI (523) LORA_TASK: LoRa TX task started[0m
+[0;32mI (528) SERVER_TASK: Server task started[0m
+[0;32mI (529) wifi:wifi driver task: 3ffca400, prio:23, stack:6656, core=0[0m
+[0;32mI (556) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (556) wifi:wifi certification version: v7.0[0m
+[0;32mI (556) wifi:config NVS flash: enabled[0m
+[0;32mI (557) wifi:config nano formatting: disabled[0m
+[0;32mI (561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (566) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (570) wifi:Init management short buffer num: 32[0m
+[0;32mI (574) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (578) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (582) wifi:Init static rx buffer num: 10[0m
+[0;32mI (586) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (591) wifi_init: rx ba win: 6[0m
+[0;32mI (593) wifi_init: accept mbox: 6[0m
+[0;32mI (596) wifi_init: tcpip mbox: 32[0m
+[0;32mI (599) wifi_init: udp mbox: 6[0m
+[0;32mI (601) wifi_init: tcp mbox: 6[0m
+[0;32mI (604) wifi_init: tcp tx win: 5760[0m
+[0;32mI (607) wifi_init: tcp rx win: 5760[0m
+[0;32mI (611) wifi_init: tcp mss: 1440[0m
+[0;32mI (614) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (617) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (621) WIFI_TASK: Found saved WiFi credentials, connecting to: New Qbitronics_EXT[0m
+[0;32mI (629) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (705) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (746) wifi:mode : sta (10:06:1c:b5:30:ec)[0m
+[0;32mI (747) wifi:enable tsf[0m
+[0;32mI (528) MAIN: All tasks created[0m
+[0;32mI (750) BUTTON_TASK: Button pressed[0m
+[0;32mI (751) WIFI: WiFi started, connecting...[0m
+[0;32mI (763) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (765) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (775) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (782) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (833) wifi:connected with New Qbitronics_EXT, aid = 2, channel 11, BW20, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (834) wifi:security: WPA2-PSK, phy: bgn, rssi: -64[0m
+[0;32mI (839) wifi:pm start, type: 1[0m
+
+[0;32mI (840) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (882) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2295) esp_netif_handlers: sta ip: 192.168.29.119, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (2296) WIFI: Got IP: 192.168.29.119[0m
+[0;32mI (5536) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (5536) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (5536) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (5537) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (5560) wifi:<ba-add>idx:0 (ifx:0, ec:75:0c:8d:26:4a), tid:0, ssn:5, winSize:64[0m
+[0;32mI (5615) wifi:<ba-add>idx:1 (ifx:0, ec:75:0c:8d:26:4a), tid:1, ssn:1, winSize:64[0m
+[0;32mI (5663) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (5664) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (5670) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (5689) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (5750) MAIN: Checking internet connectivity...[0m
+[0;32mI (7178) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (7178) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (7178) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (7179) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (7302) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (7302) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (7309) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (7340) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:5256
+load:0x40078000,len:15388
+ho 0 tail 12 room 4
+load:0x40080400,len:3460
+entry 0x400805c8
+[0;32mI (380) cpu_start: Multicore app[0m
+[0;32mI (388) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (389) cpu_start: Pro cpu start user code[0m
+[0;32mI (389) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (391) app_init: Application information:[0m
+[0;32mI (394) app_init: Project name:     esp32_lora_valve[0m
+[0;32mI (399) app_init: App version:      1[0m
+[0;32mI (403) app_init: Compile time:     Feb 17 2026 09:36:51[0m
+[0;32mI (408) app_init: ELF file SHA256:  2ff649f03...[0m
+[0;32mI (412) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (416) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (420) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (424) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (428) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (434) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFB97F0 len 00026810 (154 KiB): DRAM[0m
+[0;32mI (445) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (455) heap_init: At 400996E0 len 00006920 (26 KiB): IRAM[0m
+[0;32mI (462) spi_flash: detected chip: generic[0m
+[0;32mI (464) spi_flash: flash io: dio[0m
+[0;32mI (468) main_task: Started on CPU0[0m
+[0;32mI (471) main_task: Calling app_main()[0m
+[0;32mI (473) MAIN: ESP32 LoRa Valve Control System - ESP-IDF v5.x[0m
+[0;32mI (478) MAIN: System initializing...[0m
+[0;32mI (482) SYS_INIT: System init start[0m
+[0;32mI (510) STATE_MGR: State manager initialized[0m
+[0;32mI (512) SYS_INIT: Device config loaded[0m
+[0;32mI (513) GPIO_INIT: GPIO initialized[0m
+[0;32mI (514) UART_INIT: UART initialized: TX=17, RX=16, BAUD=9600[0m
+[0;32mI (515) SYS_INIT: System init done[0m
+[0;32mI (521) MAIN: Creating FreeRTOS tasks...[0m
+[0;32mI (522) BUTTON_TASK: Button task started[0m
+[0;32mI (523) LORA_TASK: LoRa RX task started[0m
+[0;32mI (523) LORA_TASK: LoRa TX task started[0m
+[0;32mI (528) SERVER_TASK: Server task started[0m
+[0;32mI (529) wifi:wifi driver task: 3ffca484, prio:23, stack:6656, core=0[0m
+[0;32mI (556) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (556) wifi:wifi certification version: v7.0[0m
+[0;32mI (556) wifi:config NVS flash: enabled[0m
+[0;32mI (556) wifi:config nano formatting: disabled[0m
+[0;32mI (561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (566) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (569) wifi:Init management short buffer num: 32[0m
+[0;32mI (574) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (578) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (582) wifi:Init static rx buffer num: 10[0m
+[0;32mI (586) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (591) wifi_init: rx ba win: 6[0m
+[0;32mI (592) wifi_init: accept mbox: 6[0m
+[0;32mI (596) wifi_init: tcpip mbox: 32[0m
+[0;32mI (599) wifi_init: udp mbox: 6[0m
+[0;32mI (601) wifi_init: tcp mbox: 6[0m
+[0;32mI (604) wifi_init: tcp tx win: 5760[0m
+[0;32mI (607) wifi_init: tcp rx win: 5760[0m
+[0;32mI (611) wifi_init: tcp mss: 1440[0m
+[0;32mI (613) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (617) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (621) WIFI_TASK: Found saved WiFi credentials, connecting to: New Qbitronics_EXT[0m
+[0;32mI (629) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (706) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (708) BUTTON_TASK: Button pressed[0m
+[0;32mI (528) MAIN: All tasks created[0m
+[0;32mI (720) wifi:mode : sta (10:06:1c:b5:30:ec)[0m
+[0;32mI (721) wifi:enable tsf[0m
+[0;32mI (724) WIFI: WiFi started, connecting...[0m
+[0;32mI (736) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (738) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (753) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (765) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (803) wifi:connected with New Qbitronics_EXT, aid = 2, channel 11, BW20, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (804) wifi:security: WPA2-PSK, phy: bgn, rssi: -77[0m
+[0;32mI (809) wifi:pm start, type: 1[0m
+
+[0;32mI (810) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (860) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2683) esp_netif_handlers: sta ip: 192.168.29.119, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (2684) WIFI: Got IP: 192.168.29.119[0m
+[0;32mI (4447) wifi:<ba-add>idx:0 (ifx:0, ec:75:0c:8d:26:4a), tid:0, ssn:5, winSize:64[0m
+[0;32mI (5536) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (5536) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (5536) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (5537) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (5723) MAIN: Checking internet connectivity...[0m
+[0;32mI (5842) wifi:<ba-add>idx:1 (ifx:0, ec:75:0c:8d:26:4a), tid:1, ssn:1, winSize:64[0m
+[0;32mI (6000) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (6001) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (6007) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (6033) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (7515) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (7515) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (7515) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (7516) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (7605) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (7606) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (7613) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (7634) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (8801) SERVER_TASK: HTTP GET Status = 200[0m
+[0;32mI (8803) MAIN: Internet check: OK[0m
+[0;32mI (8803) MAIN: System running[0m
+[0;32mI (12121) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (12121) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (12121) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (12122) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (12395) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (12396) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (12403) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (12435) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (13911) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (13911) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (13911) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (13912) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (14022) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (14023) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (14030) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (14036) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (16708) BUTTON_TASK: Button held - erasing config[0m
+[0;32mI (16718) STORAGE: All parameters erased[0m
+[0;32mI (16718) BUTTON_TASK: Restarting...[0m
+[0;32mI (17719) wifi:state: run -> init (0x0)[0m
+[0;32mI (17722) wifi:pm stop, total sleep time: 13643240 us / 16912517 us[0m
+
+[0;32mI (17723) wifi:<ba-del>idx:0, tid:0[0m
+[0;32mI (17723) wifi:<ba-del>idx:1, tid:1[0m
+[0;32mI (17724) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (17735) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (17774) wifi:flush txq[0m
+[0;32mI (17774) wifi:stop sw txq[0m
+[0;32mI (17774) wifi:lmac stop hw txq[0m
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:5256
+load:0x40078000,len:15388
+ho 0 tail 12 room 4
+load:0x40080400,len:3460
+entry 0x400805c8
+[0;32mI (380) cpu_start: Multicore app[0m
+[0;32mI (388) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (388) cpu_start: Pro cpu start user code[0m
+[0;32mI (388) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (390) app_init: Application information:[0m
+[0;32mI (394) app_init: Project name:     esp32_lora_valve[0m
+[0;32mI (399) app_init: App version:      1[0m
+[0;32mI (402) app_init: Compile time:     Feb 17 2026 09:36:51[0m
+[0;32mI (407) app_init: ELF file SHA256:  2ff649f03...[0m
+[0;32mI (411) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (416) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (420) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (424) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (428) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (434) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFB97F0 len 00026810 (154 KiB): DRAM[0m
+[0;32mI (444) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (455) heap_init: At 400996E0 len 00006920 (26 KiB): IRAM[0m
+[0;32mI (462) spi_flash: detected chip: generic[0m
+[0;32mI (464) spi_flash: flash io: dio[0m
+[0;32mI (468) main_task: Started on CPU0[0m
+[0;32mI (471) main_task: Calling app_main()[0m
+[0;32mI (473) MAIN: ESP32 LoRa Valve Control System - ESP-IDF v5.x[0m
+[0;32mI (478) MAIN: System initializing...[0m
+[0;32mI (482) SYS_INIT: System init start[0m
+[0;32mI (508) STATE_MGR: State manager initialized[0m
+[0;32mI (509) SYS_INIT: Device config loaded[0m
+[0;33mW (509) SYS_INIT: No slave ID found: setup required via AP/web UI[0m
+[0;32mI (511) GPIO_INIT: GPIO initialized[0m
+[0;32mI (515) UART_INIT: UART initialized: TX=17, RX=16, BAUD=9600[0m
+[0;32mI (519) SYS_INIT: System init done[0m
+[0;32mI (523) MAIN: Creating FreeRTOS tasks...[0m
+[0;32mI (526) BUTTON_TASK: Button task started[0m
+[0;32mI (527) LORA_TASK: LoRa RX task started[0m
+[0;32mI (527) LORA_TASK: LoRa TX task started[0m
+[0;32mI (532) SERVER_TASK: Server task started[0m
+[0;32mI (533) wifi:wifi driver task: 3ffca484, prio:23, stack:6656, core=0[0m
+[0;32mI (560) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (560) wifi:wifi certification version: v7.0[0m
+[0;32mI (560) wifi:config NVS flash: enabled[0m
+[0;32mI (561) wifi:config nano formatting: disabled[0m
+[0;32mI (565) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (570) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (574) wifi:Init management short buffer num: 32[0m
+[0;32mI (578) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (582) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (586) wifi:Init static rx buffer num: 10[0m
+[0;32mI (590) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (595) wifi_init: rx ba win: 6[0m
+[0;32mI (597) wifi_init: accept mbox: 6[0m
+[0;32mI (600) wifi_init: tcpip mbox: 32[0m
+[0;32mI (603) wifi_init: udp mbox: 6[0m
+[0;32mI (606) wifi_init: tcp mbox: 6[0m
+[0;32mI (608) wifi_init: tcp tx win: 5760[0m
+[0;32mI (612) wifi_init: tcp rx win: 5760[0m
+[0;32mI (615) wifi_init: tcp mss: 1440[0m
+[0;32mI (618) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (621) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (625) WIFI_TASK: Saved WiFi present but device needs setup — starting AP+STA for web setup: SMART SOS[0m
+[0;32mI (635) BUTTON_TASK: Button pressed[0m
+[0;32mI (641) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (716) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (532) MAIN: All tasks created[0m
+[0;32mI (755) wifi:mode : sta (10:06:1c:b5:30:ec) + softAP (10:06:1c:b5:30:ed)[0m
+[0;32mI (756) wifi:enable tsf[0m
+[0;32mI (760) wifi:Total power save buffer number: 16[0m
+[0;32mI (761) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (763) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (768) WIFI: WiFi started, connecting...[0m
+[0;32mI (773) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (781) wifi:ap channel adjust o:1,1 n:11,2[0m
+[0;32mI (782) wifi:new:<11,0>, old:<1,1>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (790) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (798) DNS: DNS captive portal started[0m
+[0;32mI (802) WIFI_TASK: Captive portal ready at 192.168.4.1[0m
+[0;32mI (803) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (823) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (866) wifi:connected with New Qbitronics_EXT, aid = 2, channel 11, BW20, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (866) wifi:security: WPA2-PSK, phy: bgn, rssi: -73[0m
+[0;32mI (871) wifi:pm start, type: 1[0m
+
+[0;32mI (872) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (898) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2193) esp_netif_handlers: sta ip: 192.168.29.119, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (2194) WIFI: Got IP: 192.168.29.119[0m
+[0;33mW (5541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (5718) MAIN: Checking internet connectivity...[0m
+[0;33mW (8718) MAIN: No slave ID configured[0m
+[0;32mI (8718) MAIN: System running[0m
+[0;33mW (10541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (15541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (16718) BUTTON_TASK: Button held - erasing config[0m
+[0;32mI (16726) STORAGE: All parameters erased[0m
+[0;32mI (16726) BUTTON_TASK: Restarting...[0m
+[0;32mI (17726) wifi:state: run -> init (0x0)[0m
+[0;32mI (17730) wifi:pm stop, total sleep time: 14607338 us / 16858291 us[0m
+
+[0;32mI (17731) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (17738) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (17788) wifi:flush txq[0m
+[0;32mI (17788) wifi:stop sw txq[0m
+[0;32mI (17788) wifi:lmac stop hw txq[0m
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:5256
+load:0x40078000,len:15388
+ho 0 tail 12 room 4
+load:0x40080400,len:3460
+entry 0x400805c8
+[0;32mI (380) cpu_start: Multicore app[0m
+[0;32mI (388) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (388) cpu_start: Pro cpu start user code[0m
+[0;32mI (388) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (390) app_init: Application information:[0m
+[0;32mI (394) app_init: Project name:     esp32_lora_valve[0m
+[0;32mI (399) app_init: App version:      1[0m
+[0;32mI (402) app_init: Compile time:     Feb 17 2026 09:36:51[0m
+[0;32mI (407) app_init: ELF file SHA256:  2ff649f03...[0m
+[0;32mI (411) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (416) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (420) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (424) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (428) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (434) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFB97F0 len 00026810 (154 KiB): DRAM[0m
+[0;32mI (444) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (455) heap_init: At 400996E0 len 00006920 (26 KiB): IRAM[0m
+[0;32mI (462) spi_flash: detected chip: generic[0m
+[0;32mI (464) spi_flash: flash io: dio[0m
+[0;32mI (468) main_task: Started on CPU0[0m
+[0;32mI (471) main_task: Calling app_main()[0m
+[0;32mI (473) MAIN: ESP32 LoRa Valve Control System - ESP-IDF v5.x[0m
+[0;32mI (478) MAIN: System initializing...[0m
+[0;32mI (482) SYS_INIT: System init start[0m
+[0;32mI (508) STATE_MGR: State manager initialized[0m
+[0;32mI (509) SYS_INIT: Device config loaded[0m
+[0;33mW (510) SYS_INIT: No slave ID found: setup required via AP/web UI[0m
+[0;32mI (512) GPIO_INIT: GPIO initialized[0m
+[0;32mI (516) UART_INIT: UART initialized: TX=17, RX=16, BAUD=9600[0m
+[0;32mI (520) SYS_INIT: System init done[0m
+[0;32mI (524) MAIN: Creating FreeRTOS tasks...[0m
+[0;32mI (526) BUTTON_TASK: Button task started[0m
+[0;32mI (527) LORA_TASK: LoRa RX task started[0m
+[0;32mI (527) LORA_TASK: LoRa TX task started[0m
+[0;32mI (533) SERVER_TASK: Server task started[0m
+[0;32mI (534) wifi:wifi driver task: 3ffca484, prio:23, stack:6656, core=0[0m
+[0;32mI (560) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (561) wifi:wifi certification version: v7.0[0m
+[0;32mI (561) wifi:config NVS flash: enabled[0m
+[0;32mI (561) wifi:config nano formatting: disabled[0m
+[0;32mI (565) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (570) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (574) wifi:Init management short buffer num: 32[0m
+[0;32mI (578) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (583) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (587) wifi:Init static rx buffer num: 10[0m
+[0;32mI (590) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (595) wifi_init: rx ba win: 6[0m
+[0;32mI (597) wifi_init: accept mbox: 6[0m
+[0;32mI (600) wifi_init: tcpip mbox: 32[0m
+[0;32mI (603) wifi_init: udp mbox: 6[0m
+[0;32mI (606) wifi_init: tcp mbox: 6[0m
+[0;32mI (609) wifi_init: tcp tx win: 5760[0m
+[0;32mI (612) wifi_init: tcp rx win: 5760[0m
+[0;32mI (615) wifi_init: tcp mss: 1440[0m
+[0;32mI (618) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (622) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (626) WIFI_TASK: Saved WiFi present but device needs setup — starting AP+STA for web setup: SMART SOS[0m
+[0;32mI (640) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (715) wifi:mode : sta (10:06:1c:b5:30:ec) + softAP (10:06:1c:b5:30:ed)[0m
+[0;32mI (716) wifi:enable tsf[0m
+[0;32mI (721) wifi:Total power save buffer number: 16[0m
+[0;32mI (721) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (723) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (533) MAIN: All tasks created[0m
+[0;32mI (728) WIFI: WiFi started, connecting...[0m
+[0;32mI (737) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (743) wifi:ap channel adjust o:1,1 n:11,2[0m
+[0;32mI (745) wifi:new:<11,0>, old:<1,1>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (753) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (761) DNS: DNS captive portal started[0m
+[0;32mI (764) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (768) WIFI_TASK: Captive portal ready at 192.168.4.1[0m
+[0;32mI (736) BUTTON_TASK: Button pressed[0m
+[0;32mI (770) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (816) wifi:connected with New Qbitronics_EXT, aid = 2, channel 11, BW20, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (817) wifi:security: WPA2-PSK, phy: bgn, rssi: -67[0m
+[0;32mI (822) wifi:pm start, type: 1[0m
+
+[0;32mI (822) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (917) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2223) esp_netif_handlers: sta ip: 192.168.29.119, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (2224) WIFI: Got IP: 192.168.29.119[0m
+[0;33mW (5541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (5736) MAIN: Checking internet connectivity...[0m
+[0;33mW (8736) MAIN: No slave ID configured[0m
+[0;32mI (8736) MAIN: System running[0m
+[0;33mW (10541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (13597) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (13598) wifi:station: c6:c4:8c:a4:f1:e7 join, AID=1, bgn, 20[0m
+[0;32mI (13697) wifi:<ba-add>idx:2 (ifx:1, c6:c4:8c:a4:f1:e7), tid:0, ssn:0, winSize:64[0m
+[0;32mI (13974) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;33mW (14741) httpd_uri: httpd_uri: URI '/mtuprobe' not found[0m
+[0;33mW (14742) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (15541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (15886) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (15887) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (16776) BUTTON_TASK: Button held - erasing config[0m
+[0;32mI (16785) STORAGE: All parameters erased[0m
+[0;32mI (16785) BUTTON_TASK: Restarting...[0m
+[0;32mI (17785) wifi:state: run -> init (0x0)[0m
+[0;32mI (17789) wifi:pm stop, total sleep time: 14682923 us / 16966740 us[0m
+
+[0;32mI (17790) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (17796) wifi:station: c6:c4:8c:a4:f1:e7 leave, AID = 1, reason = 2, bss_flags is 691299, bss:0x3ffd8348[0m
+[0;32mI (17803) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (17811) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (17814) wifi:new:<11,2>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (17826) WIFI: WiFi disconnected, retrying...[0m
+[0;33mW (17828) httpd_txrx: httpd_sock_err: error in recv : 113[0m
+[0;32mI (17895) wifi:flush txq[0m
+[0;32mI (17895) wifi:stop sw txq[0m
+[0;32mI (17895) wifi:lmac stop hw txq[0m
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:5256
+load:0x40078000,len:15388
+ho 0 tail 12 room 4
+load:0x40080400,len:3460
+entry 0x400805c8
+[0;32mI (380) cpu_start: Multicore app[0m
+[0;32mI (388) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (388) cpu_start: Pro cpu start user code[0m
+[0;32mI (388) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (390) app_init: Application information:[0m
+[0;32mI (394) app_init: Project name:     esp32_lora_valve[0m
+[0;32mI (399) app_init: App version:      1[0m
+[0;32mI (402) app_init: Compile time:     Feb 17 2026 09:36:51[0m
+[0;32mI (407) app_init: ELF file SHA256:  2ff649f03...[0m
+[0;32mI (411) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (416) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (420) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (424) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (428) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (434) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFB97F0 len 00026810 (154 KiB): DRAM[0m
+[0;32mI (444) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (455) heap_init: At 400996E0 len 00006920 (26 KiB): IRAM[0m
+[0;32mI (462) spi_flash: detected chip: generic[0m
+[0;32mI (464) spi_flash: flash io: dio[0m
+[0;32mI (468) main_task: Started on CPU0[0m
+[0;32mI (471) main_task: Calling app_main()[0m
+[0;32mI (473) MAIN: ESP32 LoRa Valve Control System - ESP-IDF v5.x[0m
+[0;32mI (478) MAIN: System initializing...[0m
+[0;32mI (482) SYS_INIT: System init start[0m
+[0;32mI (508) STATE_MGR: State manager initialized[0m
+[0;32mI (509) SYS_INIT: Device config loaded[0m
+[0;33mW (510) SYS_INIT: No slave ID found: setup required via AP/web UI[0m
+[0;32mI (512) GPIO_INIT: GPIO initialized[0m
+[0;32mI (516) UART_INIT: UART initialized: TX=17, RX=16, BAUD=9600[0m
+[0;32mI (520) SYS_INIT: System init done[0m
+[0;32mI (524) MAIN: Creating FreeRTOS tasks...[0m
+[0;32mI (526) BUTTON_TASK: Button task started[0m
+[0;32mI (527) LORA_TASK: LoRa RX task started[0m
+[0;32mI (527) LORA_TASK: LoRa TX task started[0m
+[0;32mI (533) SERVER_TASK: Server task started[0m
+[0;32mI (534) wifi:wifi driver task: 3ffca484, prio:23, stack:6656, core=0[0m
+[0;32mI (560) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (561) wifi:wifi certification version: v7.0[0m
+[0;32mI (561) wifi:config NVS flash: enabled[0m
+[0;32mI (561) wifi:config nano formatting: disabled[0m
+[0;32mI (565) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (570) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (574) wifi:Init management short buffer num: 32[0m
+[0;32mI (578) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (583) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (587) wifi:Init static rx buffer num: 10[0m
+[0;32mI (590) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (595) wifi_init: rx ba win: 6[0m
+[0;32mI (597) wifi_init: accept mbox: 6[0m
+[0;32mI (600) wifi_init: tcpip mbox: 32[0m
+[0;32mI (603) wifi_init: udp mbox: 6[0m
+[0;32mI (606) wifi_init: tcp mbox: 6[0m
+[0;32mI (609) wifi_init: tcp tx win: 5760[0m
+[0;32mI (612) wifi_init: tcp rx win: 5760[0m
+[0;32mI (615) wifi_init: tcp mss: 1440[0m
+[0;32mI (618) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (622) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (626) WIFI_TASK: Saved WiFi present but device needs setup — starting AP+STA for web setup: SMART SOS[0m
+[0;32mI (640) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (713) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (727) wifi:mode : sta (10:06:1c:b5:30:ec) + softAP (10:06:1c:b5:30:ed)[0m
+[0;32mI (728) wifi:enable tsf[0m
+[0;32mI (732) wifi:Total power save buffer number: 16[0m
+[0;32mI (733) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (734) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (533) MAIN: All tasks created[0m
+[0;32mI (740) WIFI: WiFi started, connecting...[0m
+[0;32mI (739) BUTTON_TASK: Button pressed[0m
+[0;32mI (748) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (757) wifi:ap channel adjust o:1,1 n:11,2[0m
+[0;32mI (759) wifi:new:<11,0>, old:<1,1>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (767) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (775) DNS: DNS captive portal started[0m
+[0;32mI (778) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (783) WIFI_TASK: Captive portal ready at 192.168.4.1[0m
+[0;32mI (786) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (836) wifi:connected with New Qbitronics_EXT, aid = 2, channel 11, BW20, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (837) wifi:security: WPA2-PSK, phy: bgn, rssi: -58[0m
+[0;32mI (842) wifi:pm start, type: 1[0m
+
+[0;32mI (842) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (934) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2245) esp_netif_handlers: sta ip: 192.168.29.119, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (2246) WIFI: Got IP: 192.168.29.119[0m
+[0;32mI (4114) wifi:<ba-add>idx:0 (ifx:0, ec:75:0c:8d:26:4a), tid:0, ssn:3, winSize:64[0m
+[0;32mI (5445) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (5446) wifi:station: c6:c4:8c:a4:f1:e7 join, AID=1, bgn, 20[0m
+[0;32mI (5526) wifi:<ba-add>idx:2 (ifx:1, c6:c4:8c:a4:f1:e7), tid:0, ssn:0, winSize:64[0m
+[0;33mW (5541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (5701) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;32mI (5748) MAIN: Checking internet connectivity...[0m
+[0;33mW (8748) MAIN: No slave ID configured[0m
+[0;32mI (8748) MAIN: System running[0m
+[0;33mW (10541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (15541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (16748) BUTTON_TASK: Button held - erasing config[0m
+[0;32mI (16756) STORAGE: All parameters erased[0m
+[0;32mI (16756) BUTTON_TASK: Restarting...[0m
+[0;32mI (17756) wifi:state: run -> init (0x0)[0m
+[0;32mI (17760) wifi:pm stop, total sleep time: 14839364 us / 16917718 us[0m
+
+[0;32mI (17761) wifi:<ba-del>idx:0, tid:0[0m
+[0;32mI (17761) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (17770) wifi:station: c6:c4:8c:a4:f1:e7 leave, AID = 1, reason = 2, bss_flags is 691315, bss:0x3ffd8328[0m
+[0;32mI (17778) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (17785) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (17788) wifi:new:<11,2>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (17800) WIFI: WiFi disconnected, retrying...[0m
+[0;33mW (17802) httpd_txrx: httpd_sock_err: error in recv : 113[0m
+[0;32mI (17899) wifi:flush txq[0m
+[0;32mI (17899) wifi:stop sw txq[0m
+[0;32mI (17899) wifi:lmac stop hw txq[0m
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:5256
+load:0x40078000,len:15388
+ho 0 tail 12 room 4
+load:0x40080400,len:3460
+entry 0x400805c8
+[0;32mI (380) cpu_start: Multicore app[0m
+[0;32mI (388) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (388) cpu_start: Pro cpu start user code[0m
+[0;32mI (388) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (390) app_init: Application information:[0m
+[0;32mI (394) app_init: Project name:     esp32_lora_valve[0m
+[0;32mI (399) app_init: App version:      1[0m
+[0;32mI (402) app_init: Compile time:     Feb 17 2026 09:36:51[0m
+[0;32mI (407) app_init: ELF file SHA256:  2ff649f03...[0m
+[0;32mI (412) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (416) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (420) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (424) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (428) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (434) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFB97F0 len 00026810 (154 KiB): DRAM[0m
+[0;32mI (444) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (455) heap_init: At 400996E0 len 00006920 (26 KiB): IRAM[0m
+[0;32mI (462) spi_flash: detected chip: generic[0m
+[0;32mI (464) spi_flash: flash io: dio[0m
+[0;32mI (468) main_task: Started on CPU0[0m
+[0;32mI (471) main_task: Calling app_main()[0m
+[0;32mI (473) MAIN: ESP32 LoRa Valve Control System - ESP-IDF v5.x[0m
+[0;32mI (478) MAIN: System initializing...[0m
+[0;32mI (482) SYS_INIT: System init start[0m
+[0;32mI (508) STATE_MGR: State manager initialized[0m
+[0;32mI (509) SYS_INIT: Device config loaded[0m
+[0;33mW (509) SYS_INIT: No slave ID found: setup required via AP/web UI[0m
+[0;32mI (511) GPIO_INIT: GPIO initialized[0m
+[0;32mI (515) UART_INIT: UART initialized: TX=17, RX=16, BAUD=9600[0m
+[0;32mI (519) SYS_INIT: System init done[0m
+[0;32mI (523) MAIN: Creating FreeRTOS tasks...[0m
+[0;32mI (526) BUTTON_TASK: Button task started[0m
+[0;32mI (527) LORA_TASK: LoRa RX task started[0m
+[0;32mI (527) LORA_TASK: LoRa TX task started[0m
+[0;32mI (532) SERVER_TASK: Server task started[0m
+[0;32mI (533) wifi:wifi driver task: 3ffca484, prio:23, stack:6656, core=0[0m
+[0;32mI (560) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (560) wifi:wifi certification version: v7.0[0m
+[0;32mI (560) wifi:config NVS flash: enabled[0m
+[0;32mI (561) wifi:config nano formatting: disabled[0m
+[0;32mI (565) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (570) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (574) wifi:Init management short buffer num: 32[0m
+[0;32mI (578) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (582) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (586) wifi:Init static rx buffer num: 10[0m
+[0;32mI (590) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (595) wifi_init: rx ba win: 6[0m
+[0;32mI (597) wifi_init: accept mbox: 6[0m
+[0;32mI (600) wifi_init: tcpip mbox: 32[0m
+[0;32mI (603) wifi_init: udp mbox: 6[0m
+[0;32mI (606) wifi_init: tcp mbox: 6[0m
+[0;32mI (608) wifi_init: tcp tx win: 5760[0m
+[0;32mI (612) wifi_init: tcp rx win: 5760[0m
+[0;32mI (615) wifi_init: tcp mss: 1440[0m
+[0;32mI (618) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (621) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (625) WIFI_TASK: Saved WiFi present but device needs setup — starting AP+STA for web setup: SMART SOS[0m
+[0;32mI (640) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (715) wifi:mode : sta (10:06:1c:b5:30:ec) + softAP (10:06:1c:b5:30:ed)[0m
+[0;32mI (716) wifi:enable tsf[0m
+[0;32mI (720) wifi:Total power save buffer number: 16[0m
+[0;32mI (721) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (723) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (532) MAIN: All tasks created[0m
+[0;32mI (728) WIFI: WiFi started, connecting...[0m
+[0;32mI (728) BUTTON_TASK: Button pressed[0m
+[0;32mI (736) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (744) wifi:ap channel adjust o:1,1 n:11,2[0m
+[0;32mI (748) wifi:new:<11,0>, old:<1,1>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (756) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (763) DNS: DNS captive portal started[0m
+[0;32mI (765) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (771) WIFI_TASK: Captive portal ready at 192.168.4.1[0m
+[0;32mI (772) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (850) wifi:connected with New Qbitronics_EXT, aid = 2, channel 11, BW20, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (851) wifi:security: WPA2-PSK, phy: bgn, rssi: -60[0m
+[0;32mI (856) wifi:pm start, type: 1[0m
+
+[0;32mI (856) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (946) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (1056) wifi:<ba-add>idx:0 (ifx:0, ec:75:0c:8d:26:4a), tid:0, ssn:3, winSize:64[0m
+[0;32mI (1889) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1890) wifi:station: c6:c4:8c:a4:f1:e7 join, AID=1, bgn, 20[0m
+[0;32mI (2043) wifi:<ba-add>idx:2 (ifx:1, c6:c4:8c:a4:f1:e7), tid:0, ssn:0, winSize:64[0m
+[0;32mI (2066) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;33mW (2683) httpd_uri: httpd_uri: URI '/mtuprobe' not found[0m
+[0;33mW (2683) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (3113) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (3114) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (3479) esp_netif_handlers: sta ip: 192.168.29.119, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (3480) WIFI: Got IP: 192.168.29.119[0m
+[0;33mW (5541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (5771) MAIN: Checking internet connectivity...[0m
+[0;33mW (8771) MAIN: No slave ID configured[0m
+[0;32mI (8771) MAIN: System running[0m
+[0;33mW (10541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (15541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (16771) BUTTON_TASK: Button held - erasing config[0m
+[0;32mI (16779) STORAGE: All parameters erased[0m
+[0;32mI (16779) BUTTON_TASK: Restarting...[0m
+[0;32mI (17779) wifi:state: run -> init (0x0)[0m
+[0;32mI (17783) wifi:pm stop, total sleep time: 14786220 us / 16926928 us[0m
+
+[0;32mI (17784) wifi:<ba-del>idx:0, tid:0[0m
+[0;32mI (17784) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (17793) wifi:station: c6:c4:8c:a4:f1:e7 leave, AID = 1, reason = 2, bss_flags is 691315, bss:0x3ffd8358[0m
+[0;32mI (17801) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (17808) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (17811) wifi:new:<11,2>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (17823) WIFI: WiFi disconnected, retrying...[0m
+[0;33mW (17825) httpd_txrx: httpd_sock_err: error in recv : 113[0m
+[0;33mW (17829) httpd_txrx: httpd_sock_err: error in recv : 113[0m
+[0;32mI (17892) wifi:flush txq[0m
+[0;32mI (17892) wifi:stop sw txq[0m
+[0;32mI (17892) wifi:lmac stop hw txq[0m
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:5256
+load:0x40078000,len:15388
+ho 0 tail 12 room 4
+load:0x40080400,len:3460
+entry 0x400805c8
+[0;32mI (380) cpu_start: Multicore app[0m
+[0;32mI (388) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (388) cpu_start: Pro cpu start user code[0m
+[0;32mI (388) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (390) app_init: Application information:[0m
+[0;32mI (394) app_init: Project name:     esp32_lora_valve[0m
+[0;32mI (399) app_init: App version:      1[0m
+[0;32mI (402) app_init: Compile time:     Feb 17 2026 09:36:51[0m
+[0;32mI (407) app_init: ELF file SHA256:  2ff649f03...[0m
+[0;32mI (412) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (416) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (420) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (424) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (428) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (434) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFB97F0 len 00026810 (154 KiB): DRAM[0m
+[0;32mI (444) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (455) heap_init: At 400996E0 len 00006920 (26 KiB): IRAM[0m
+[0;32mI (462) spi_flash: detected chip: generic[0m
+[0;32mI (464) spi_flash: flash io: dio[0m
+[0;32mI (468) main_task: Started on CPU0[0m
+[0;32mI (471) main_task: Calling app_main()[0m
+[0;32mI (473) MAIN: ESP32 LoRa Valve Control System - ESP-IDF v5.x[0m
+[0;32mI (478) MAIN: System initializing...[0m
+[0;32mI (482) SYS_INIT: System init start[0m
+[0;32mI (508) STATE_MGR: State manager initialized[0m
+[0;32mI (509) SYS_INIT: Device config loaded[0m
+[0;33mW (509) SYS_INIT: No slave ID found: setup required via AP/web UI[0m
+[0;32mI (511) GPIO_INIT: GPIO initialized[0m
+[0;32mI (515) UART_INIT: UART initialized: TX=17, RX=16, BAUD=9600[0m
+[0;32mI (519) SYS_INIT: System init done[0m
+[0;32mI (523) MAIN: Creating FreeRTOS tasks...[0m
+[0;32mI (526) BUTTON_TASK: Button task started[0m
+[0;32mI (527) LORA_TASK: LoRa RX task started[0m
+[0;32mI (527) LORA_TASK: LoRa TX task started[0m
+[0;32mI (532) SERVER_TASK: Server task started[0m
+[0;32mI (533) wifi:wifi driver task: 3ffca484, prio:23, stack:6656, core=0[0m
+[0;32mI (560) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (560) wifi:wifi certification version: v7.0[0m
+[0;32mI (560) wifi:config NVS flash: enabled[0m
+[0;32mI (561) wifi:config nano formatting: disabled[0m
+[0;32mI (565) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (570) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (574) wifi:Init management short buffer num: 32[0m
+[0;32mI (578) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (582) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (586) wifi:Init static rx buffer num: 10[0m
+[0;32mI (590) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (595) wifi_init: rx ba win: 6[0m
+[0;32mI (597) wifi_init: accept mbox: 6[0m
+[0;32mI (600) wifi_init: tcpip mbox: 32[0m
+[0;32mI (603) wifi_init: udp mbox: 6[0m
+[0;32mI (606) wifi_init: tcp mbox: 6[0m
+[0;32mI (608) wifi_init: tcp tx win: 5760[0m
+[0;32mI (612) wifi_init: tcp rx win: 5760[0m
+[0;32mI (615) wifi_init: tcp mss: 1440[0m
+[0;32mI (618) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (621) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (625) WIFI_TASK: Saved WiFi present but device needs setup — starting AP+STA for web setup: SMART SOS[0m
+[0;32mI (640) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (714) wifi:mode : sta (10:06:1c:b5:30:ec) + softAP (10:06:1c:b5:30:ed)[0m
+[0;32mI (715) wifi:enable tsf[0m
+[0;32mI (720) wifi:Total power save buffer number: 16[0m
+[0;32mI (720) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (722) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (532) MAIN: All tasks created[0m
+[0;32mI (727) WIFI: WiFi started, connecting...[0m
+[0;32mI (735) BUTTON_TASK: Button pressed[0m
+[0;32mI (736) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (743) wifi:ap channel adjust o:1,1 n:11,2[0m
+[0;32mI (747) wifi:new:<11,0>, old:<1,1>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (755) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (763) DNS: DNS captive portal started[0m
+[0;32mI (765) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (770) WIFI_TASK: Captive portal ready at 192.168.4.1[0m
+[0;32mI (771) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (845) wifi:connected with New Qbitronics_EXT, aid = 2, channel 11, BW20, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (846) wifi:security: WPA2-PSK, phy: bgn, rssi: -56[0m
+[0;32mI (851) wifi:pm start, type: 1[0m
+
+[0;32mI (851) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (865) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (5145) esp_netif_handlers: sta ip: 192.168.29.119, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (5146) WIFI: Got IP: 192.168.29.119[0m
+[0;33mW (5541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (5735) MAIN: Checking internet connectivity...[0m
+[0;33mW (8735) MAIN: No slave ID configured[0m
+[0;32mI (8735) MAIN: System running[0m
+[0;32mI (9590) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9591) wifi:station: c6:c4:8c:a4:f1:e7 join, AID=1, bgn, 20[0m
+[0;32mI (9769) wifi:<ba-add>idx:2 (ifx:1, c6:c4:8c:a4:f1:e7), tid:0, ssn:0, winSize:64[0m
+[0;32mI (9796) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;33mW (10478) httpd_uri: httpd_uri: URI '/mtuprobe' not found[0m
+[0;33mW (10479) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (10541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (10841) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (10842) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (15541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (16759) BUTTON_TASK: Button held - erasing config[0m
+[0;32mI (16767) STORAGE: All parameters erased[0m
+[0;32mI (16767) BUTTON_TASK: Restarting...[0m
+[0;32mI (17767) wifi:state: run -> init (0x0)[0m
+[0;32mI (17771) wifi:pm stop, total sleep time: 14388412 us / 16919901 us[0m
+
+[0;32mI (17772) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (17778) wifi:station: c6:c4:8c:a4:f1:e7 leave, AID = 1, reason = 2, bss_flags is 691315, bss:0x3ffd8330[0m
+[0;32mI (17785) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (17793) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (17796) wifi:new:<11,2>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (17808) WIFI: WiFi disconnected, retrying...[0m
+[0;33mW (17811) httpd_txrx: httpd_sock_err: error in recv : 113[0m
+[0;33mW (17813) httpd_txrx: httpd_sock_err: error in recv : 113[0m
+[0;32mI (17887) wifi:flush txq[0m
+[0;32mI (17887) wifi:stop sw txq[0m
+[0;32mI (17887) wifi:lmac stop hw txq[0m
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:5256
+load:0x40078000,len:15388
+ho 0 tail 12 room 4
+load:0x40080400,len:3460
+entry 0x400805c8
+[0;32mI (380) cpu_start: Multicore app[0m
+[0;32mI (388) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (388) cpu_start: Pro cpu start user code[0m
+[0;32mI (388) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (390) app_init: Application information:[0m
+[0;32mI (394) app_init: Project name:     esp32_lora_valve[0m
+[0;32mI (399) app_init: App version:      1[0m
+[0;32mI (402) app_init: Compile time:     Feb 17 2026 09:36:51[0m
+[0;32mI (407) app_init: ELF file SHA256:  2ff649f03...[0m
+[0;32mI (412) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (416) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (420) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (424) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (428) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (434) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFB97F0 len 00026810 (154 KiB): DRAM[0m
+[0;32mI (444) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (450) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (455) heap_init: At 400996E0 len 00006920 (26 KiB): IRAM[0m
+[0;32mI (462) spi_flash: detected chip: generic[0m
+[0;32mI (464) spi_flash: flash io: dio[0m
+[0;32mI (468) main_task: Started on CPU0[0m
+[0;32mI (471) main_task: Calling app_main()[0m
+[0;32mI (473) MAIN: ESP32 LoRa Valve Control System - ESP-IDF v5.x[0m
+[0;32mI (478) MAIN: System initializing...[0m
+[0;32mI (482) SYS_INIT: System init start[0m
+[0;32mI (508) STATE_MGR: State manager initialized[0m
+[0;32mI (509) SYS_INIT: Device config loaded[0m
+[0;33mW (509) SYS_INIT: No slave ID found: setup required via AP/web UI[0m
+[0;32mI (511) GPIO_INIT: GPIO initialized[0m
+[0;32mI (515) UART_INIT: UART initialized: TX=17, RX=16, BAUD=9600[0m
+[0;32mI (519) SYS_INIT: System init done[0m
+[0;32mI (523) MAIN: Creating FreeRTOS tasks...[0m
+[0;32mI (526) BUTTON_TASK: Button task started[0m
+[0;32mI (527) LORA_TASK: LoRa RX task started[0m
+[0;32mI (527) LORA_TASK: LoRa TX task started[0m
+[0;32mI (532) SERVER_TASK: Server task started[0m
+[0;32mI (533) wifi:wifi driver task: 3ffca484, prio:23, stack:6656, core=0[0m
+[0;32mI (560) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (560) wifi:wifi certification version: v7.0[0m
+[0;32mI (560) wifi:config NVS flash: enabled[0m
+[0;32mI (561) wifi:config nano formatting: disabled[0m
+[0;32mI (565) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (570) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (574) wifi:Init management short buffer num: 32[0m
+[0;32mI (578) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (582) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (586) wifi:Init static rx buffer num: 10[0m
+[0;32mI (590) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (595) wifi_init: rx ba win: 6[0m
+[0;32mI (597) wifi_init: accept mbox: 6[0m
+[0;32mI (600) wifi_init: tcpip mbox: 32[0m
+[0;32mI (603) wifi_init: udp mbox: 6[0m
+[0;32mI (606) wifi_init: tcp mbox: 6[0m
+[0;32mI (608) wifi_init: tcp tx win: 5760[0m
+[0;32mI (612) wifi_init: tcp rx win: 5760[0m
+[0;32mI (615) wifi_init: tcp mss: 1440[0m
+[0;32mI (618) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (621) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (625) WIFI_TASK: Saved WiFi present but device needs setup — starting AP+STA for web setup: SMART SOS[0m
+[0;32mI (640) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (717) wifi:mode : sta (10:06:1c:b5:30:ec) + softAP (10:06:1c:b5:30:ed)[0m
+[0;32mI (718) wifi:enable tsf[0m
+[0;32mI (722) wifi:Total power save buffer number: 16[0m
+[0;32mI (723) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (724) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (532) MAIN: All tasks created[0m
+[0;32mI (730) WIFI: WiFi started, connecting...[0m
+[0;32mI (730) BUTTON_TASK: Button pressed[0m
+[0;32mI (738) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (744) wifi:ap channel adjust o:1,1 n:11,2[0m
+[0;32mI (750) wifi:new:<11,0>, old:<1,1>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (758) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (765) DNS: DNS captive portal started[0m
+[0;32mI (768) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (774) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (775) WIFI_TASK: Captive portal ready at 192.168.4.1[0m
+[0;32mI (849) wifi:connected with New Qbitronics_EXT, aid = 2, channel 11, BW20, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (850) wifi:security: WPA2-PSK, phy: bgn, rssi: -62[0m
+[0;32mI (855) wifi:pm start, type: 1[0m
+
+[0;32mI (855) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (889) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2295) esp_netif_handlers: sta ip: 192.168.29.119, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (2296) WIFI: Got IP: 192.168.29.119[0m
+[0;33mW (5541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (5738) MAIN: Checking internet connectivity...[0m
+[0;33mW (8738) MAIN: No slave ID configured[0m
+[0;32mI (8738) MAIN: System running[0m
+[0;33mW (10541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (10739) BUTTON_TASK: Configuration mode - manual config needed[0m
+[0;32mI (15307) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (15308) wifi:station: c6:c4:8c:a4:f1:e7 join, AID=1, bgn, 20[0m
+[0;32mI (15538) wifi:<ba-add>idx:2 (ifx:1, c6:c4:8c:a4:f1:e7), tid:0, ssn:0, winSize:64[0m
+[0;33mW (15541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (15553) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;33mW (16202) httpd_uri: httpd_uri: URI '/mtuprobe' not found[0m
+[0;33mW (16202) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (16707) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (16708) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;33mW (20541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (25541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (28132) wifi:<ba-add>idx:0 (ifx:0, ec:75:0c:8d:26:4a), tid:0, ssn:3, winSize:64[0m
+[0;33mW (30541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (35541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (40541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (45541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (46791) STORAGE: Parameters saved[0m
+[0;33mW (50541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (55541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;33mW (60541) SERVER_TASK: Waiting for internet / IDs...[0m
+[0;32mI (61966) wifi:station: c6:c4:8c:a4:f1:e7 leave, AID = 1, reason = 2, bss_flags is 691299, bss:0x3ffd836c[0m
+[0;32mI (61967) wifi:new:<11,0>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (61973) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (61976) wifi:new:<11,2>, old:<11,0>, ap:<11,2>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (61985) wifi:mode : sta (10:06:1c:b5:30:ec)[0m
+[0;33mW (61990) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;33mW (62000) httpd_txrx: httpd_sock_err: error in send : 113[0m
+[0;32mI (64002) wifi:state: run -> init (0x0)[0m
+[0;32mI (64005) wifi:pm stop, total sleep time: 55245798 us / 63150033 us[0m
+
+[0;32mI (64006) wifi:<ba-del>idx:0, tid:0[0m
+[0;32mI (64006) wifi:new:<11,0>, old:<11,2>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (64016) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (64044) wifi:flush txq[0m
+[0;32mI (64044) wifi:stop sw txq[0m
+[0;32mI (64044) wifi:lmac stop hw txq[0m
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:5256
+load:0x40078000,len:15388
+ho 0 tail 12 room 4
+load:0x40080400,len:3460
+entry 0x400805c8
+[0;32mI (380) cpu_start: Multicore app[0m
+[0;32mI (388) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (388) cpu_start: Pro cpu start user code[0m
+[0;32mI (388) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (390) app_init: Application information:[0m
+[0;32mI (394) app_init: Project name:     esp32_lora_valve[0m
+[0;32mI (399) app_init: App version:      1[0m
+[0;32mI (402) app_init: Compile time:     Feb 17 2026 09:36:51[0m
+[0;32mI (407) app_init: ELF file SHA256:  2ff649f03...[0m
+[0;32mI (411) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (416) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (420) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (424) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (428) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (434) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (439) heap_init: At 3FFB97F0 len 00026810 (154 KiB): DRAM[0m
+[0;32mI (444) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (449) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (455) heap_init: At 400996E0 len 00006920 (26 KiB): IRAM[0m
+[0;32mI (462) spi_flash: detected chip: generic[0m
+[0;32mI (464) spi_flash: flash io: dio[0m
+[0;32mI (468) main_task: Started on CPU0[0m
+[0;32mI (471) main_task: Calling app_main()[0m
+[0;32mI (473) MAIN: ESP32 LoRa Valve Control System - ESP-IDF v5.x[0m
+[0;32mI (478) MAIN: System initializing...[0m
+[0;32mI (482) SYS_INIT: System init start[0m
+[0;32mI (510) STATE_MGR: State manager initialized[0m
+[0;32mI (512) SYS_INIT: Device config loaded[0m
+[0;32mI (513) GPIO_INIT: GPIO initialized[0m
+[0;32mI (515) UART_INIT: UART initialized: TX=17, RX=16, BAUD=9600[0m
+[0;32mI (515) SYS_INIT: System init done[0m
+[0;32mI (521) MAIN: Creating FreeRTOS tasks...[0m
+[0;32mI (522) BUTTON_TASK: Button task started[0m
+[0;32mI (523) LORA_TASK: LoRa RX task started[0m
+[0;32mI (523) LORA_TASK: LoRa TX task started[0m
+[0;32mI (528) SERVER_TASK: Server task started[0m
+[0;32mI (529) wifi:wifi driver task: 3ffca400, prio:23, stack:6656, core=0[0m
+[0;32mI (556) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (556) wifi:wifi certification version: v7.0[0m
+[0;32mI (556) wifi:config NVS flash: enabled[0m
+[0;32mI (557) wifi:config nano formatting: disabled[0m
+[0;32mI (561) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (566) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (570) wifi:Init management short buffer num: 32[0m
+[0;32mI (574) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (578) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (582) wifi:Init static rx buffer num: 10[0m
+[0;32mI (586) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (591) wifi_init: rx ba win: 6[0m
+[0;32mI (593) wifi_init: accept mbox: 6[0m
+[0;32mI (596) wifi_init: tcpip mbox: 32[0m
+[0;32mI (599) wifi_init: udp mbox: 6[0m
+[0;32mI (601) wifi_init: tcp mbox: 6[0m
+[0;32mI (604) wifi_init: tcp tx win: 5760[0m
+[0;32mI (607) wifi_init: tcp rx win: 5760[0m
+[0;32mI (611) wifi_init: tcp mss: 1440[0m
+[0;32mI (614) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (617) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (621) WIFI_TASK: Found saved WiFi credentials, connecting to: New Qbitronics_EXT[0m
+[0;32mI (629) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (706) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (528) MAIN: All tasks created[0m
+[0;32mI (751) wifi:mode : sta (10:06:1c:b5:30:ec)[0m
+[0;32mI (752) wifi:enable tsf[0m
+[0;32mI (755) WIFI: WiFi started, connecting...[0m
+[0;32mI (767) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (768) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (775) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (783) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (830) wifi:connected with New Qbitronics_EXT, aid = 2, channel 11, BW20, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (831) wifi:security: WPA2-PSK, phy: bgn, rssi: -56[0m
+[0;32mI (836) wifi:pm start, type: 1[0m
+
+[0;32mI (836) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (845) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2866) esp_netif_handlers: sta ip: 192.168.29.119, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (2867) WIFI: Got IP: 192.168.29.119[0m
+[0;32mI (5536) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (5536) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (5536) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (5537) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (5555) wifi:<ba-add>idx:0 (ifx:0, ec:75:0c:8d:26:4a), tid:0, ssn:4, winSize:64[0m
+[0;32mI (5708) MAIN: Checking internet connectivity...[0m
+[0;32mI (5956) wifi:<ba-add>idx:1 (ifx:0, ec:75:0c:8d:26:4a), tid:1, ssn:1, winSize:64[0m
+[0;32mI (6035) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (6035) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (6042) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (6090) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (7550) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (7550) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (7550) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (7551) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (7667) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (7668) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (7675) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (7691) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (8778) SERVER_TASK: HTTP GET Status = 200[0m
+[0;32mI (8781) MAIN: Internet check: OK[0m
+[0;32mI (8781) MAIN: System running[0m
+[0;32mI (12183) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (12183) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (12183) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (12184) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (12268) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (12269) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (12276) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (12292) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (13784) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (13784) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (13784) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (13785) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (13884) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (13885) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (13892) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (13893) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (18400) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (18400) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (18400) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (18401) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (18494) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (18495) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (18502) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (18509) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (20010) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (20010) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (20010) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (20011) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (20093) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (20094) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (20101) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (20118) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (24609) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (24609) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (24609) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (24610) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (24697) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (24697) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (24704) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (24719) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (26213) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (26213) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (26213) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (26214) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (26288) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (26289) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (26297) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (26320) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (30805) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (30805) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (30805) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (30806) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (30883) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (30884) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (30891) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (30921) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (32399) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (32399) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (32399) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (32400) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (32484) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (32485) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (32492) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (32522) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (37000) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (37000) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (37000) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (37001) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (37087) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (37088) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (37095) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (37123) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (38603) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (38603) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (38603) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (38604) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (43396) wifi:bcn_timeout,ap_probe_send_start[0m
+[1;31mE (43615) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (43616) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (43616) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (43619) SERVER_TASK: HTTP GET failed[0m
+[0;32mI (45899) wifi:ap_probe_send over, reset wifi status to disassoc[0m
+[0;32mI (45900) wifi:state: run -> init (0xc800)[0m
+[0;32mI (45903) wifi:pm stop, total sleep time: 31329042 us / 45066698 us[0m
+
+[0;32mI (45905) wifi:<ba-del>idx:0, tid:0[0m
+[0;32mI (45908) wifi:<ba-del>idx:1, tid:1[0m
+[0;32mI (45911) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (45921) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (48122) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (48122) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (48122) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (48123) SERVER: Using slave_id  = [LWDT1Z1][0m
+[1;31mE (48131) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (48133) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (48139) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (48144) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (48337) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (49647) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (49647) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (49647) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (49648) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (49655) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (49658) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (49664) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (49670) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (50752) WIFI: WiFi disconnected, retrying...[0m
+[0;33mW (53167) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (54172) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (54172) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (54172) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (54173) SERVER: Using slave_id  = [LWDT1Z1][0m
+[1;31mE (54180) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (54183) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (54189) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (54194) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (55582) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (55697) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (55697) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (55697) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (55698) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (55707) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (55709) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (55714) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (55718) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (57998) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (60221) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (60221) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (60221) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (60222) SERVER: Using slave_id  = [LWDT1Z1][0m
+[1;31mE (60229) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (60232) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (60238) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (60243) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (60414) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (61746) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (61746) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (61747) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (61747) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (61755) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (61758) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (61763) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (61768) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (62829) WIFI: WiFi disconnected, retrying...[0m
+[0;33mW (65243) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (66271) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (66271) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (66271) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (66272) SERVER: Using slave_id  = [LWDT1Z1][0m
+[1;31mE (66279) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (66282) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (66288) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (66293) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (67659) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (67796) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (67796) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (67796) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (67797) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (67804) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (67807) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (67813) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (67818) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (70075) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (72321) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (72321) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (72321) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (72322) SERVER: Using slave_id  = [LWDT1Z1][0m
+[1;31mE (72329) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (72332) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (72338) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (72343) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (72490) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (73846) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (73846) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (73846) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (73847) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (73854) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (73857) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (73863) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (73868) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (74905) WIFI: WiFi disconnected, retrying...[0m
+[0;33mW (77320) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (78371) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (78371) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (78371) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (78372) SERVER: Using slave_id  = [LWDT1Z1][0m
+[1;31mE (78379) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (78382) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (78388) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (78393) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (79735) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (79896) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (79896) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (79896) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (79897) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (79904) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (79907) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (79913) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (79918) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (82151) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (84421) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (84421) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (84421) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (84422) SERVER: Using slave_id  = [LWDT1Z1][0m
+[1;31mE (84429) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (84432) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (84438) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (84443) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (84566) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (85946) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (85946) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (85946) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (85947) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (85954) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (85957) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (85963) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (85968) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (86981) WIFI: WiFi disconnected, retrying...[0m
+[0;33mW (89396) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (90471) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (90471) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (90471) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (90472) SERVER: Using slave_id  = [LWDT1Z1][0m
+[1;31mE (90479) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (90482) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (90488) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (90493) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (91812) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (91996) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (91996) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (91996) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (91997) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (92004) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (92007) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (92013) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (92018) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (94227) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (96521) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (96521) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (96521) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (96522) SERVER: Using slave_id  = [LWDT1Z1][0m
+[1;31mE (96529) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (96532) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (96538) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (96543) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (96643) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (98046) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (98046) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (98046) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (98047) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (98054) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (98057) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (98063) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (98068) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (99058) WIFI: WiFi disconnected, retrying...[0m
+[0;33mW (101472) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (102571) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (102571) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (102571) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (102572) SERVER: Using slave_id  = [LWDT1Z1][0m
+[1;31mE (102580) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (102583) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (102588) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (102593) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (103888) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (104096) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (104096) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (104096) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (104097) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (104105) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (104108) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (104113) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (104118) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (106303) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (108621) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (108621) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (108621) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (108622) SERVER: Using slave_id  = [LWDT1Z1][0m
+[1;31mE (108630) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (108633) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (108638) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (108643) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (108719) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (110146) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (110146) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (110146) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (110147) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (110155) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (110158) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (110163) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (110168) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (111134) WIFI: WiFi disconnected, retrying...[0m
+[0;33mW (113548) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (114671) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (114671) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (114671) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (114672) SERVER: Using slave_id  = [LWDT1Z1][0m
+[1;31mE (114680) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (114683) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (114688) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (114693) SERVER_TASK: HTTP GET failed[0m
+[0;33mW (115964) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (116196) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (116196) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (116196) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (116197) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (116205) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (116210) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (116213) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (116218) SERVER_TASK: HTTP GET failed[0m
+[0;32mI (116300) wifi:new:<2,1>, old:<11,0>, ap:<255,255>, sta:<2,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (116302) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (116307) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (117309) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (117312) wifi:new:<2,0>, old:<2,1>, ap:<255,255>, sta:<2,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (117315) WIFI: WiFi disconnected, retrying...[0m
+[0;33mW (119730) WIFI: WiFi disconnected, retrying...[0m
+[0;32mI (119981) wifi:new:<2,1>, old:<2,0>, ap:<255,255>, sta:<2,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (119983) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (119989) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (119995) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (120047) wifi:connected with New Qbitronics_EXT, aid = 1, channel 2, 40U, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (120047) wifi:security: WPA2-PSK, phy: bgn, rssi: -53[0m
+[0;32mI (120056) wifi:pm start, type: 1[0m
+
+[0;32mI (120085) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (120721) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (120722) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (120722) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (120723) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (120722) wifi:<ba-add>idx:0 (ifx:0, ec:75:0c:8d:26:4a), tid:0, ssn:5, winSize:64[0m
+[1;31mE (120738) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (120741) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (120746) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (120751) SERVER_TASK: HTTP GET failed[0m
+[0;32mI (121722) esp_netif_handlers: sta ip: 192.168.0.100, mask: 255.255.255.0, gw: 192.168.0.254[0m
+[0;32mI (121723) WIFI: Got IP: 192.168.0.100[0m
+[0;32mI (122254) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (122254) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (122254) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (122255) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (127268) esp-tls: [sock=54] select() timeout[0m
+[1;31mE (127270) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (127271) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (127273) SERVER_TASK: HTTP GET failed[0m
+[0;32mI (131513) wifi:bcn_timeout,ap_probe_send_start[0m
+[0;32mI (131776) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (131776) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (131776) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (131777) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (134016) wifi:ap_probe_send over, reset wifi status to disassoc[0m
+[0;32mI (134017) wifi:state: run -> init (0xc800)[0m
+[0;32mI (134020) wifi:pm stop, total sleep time: 4533482 us / 13963628 us[0m
+
+[0;32mI (134022) wifi:<ba-del>idx:0, tid:0[0m
+[0;32mI (134025) wifi:new:<2,0>, old:<2,1>, ap:<255,255>, sta:<2,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (134037) WIFI: WiFi disconnected, retrying...[0m
+[1;31mE (134040) esp-tls: [sock=54] delayed connect error: Software caused connection abort[0m
+[1;31mE (134045) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (134050) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (134055) SERVER_TASK: HTTP GET failed[0m
+[0;32mI (135254) wifi:new:<11,0>, old:<2,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (135256) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (135261) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (135267) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (135308) wifi:connected with New Qbitronics_EXT, aid = 2, channel 11, BW20, bssid = ec:75:0c:8d:26:4a[0m
+[0;32mI (135309) wifi:security: WPA2-PSK, phy: bgn, rssi: -58[0m
+[0;32mI (135318) wifi:pm start, type: 1[0m
+
+[0;32mI (135343) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (135558) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (135558) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (135558) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (135559) SERVER: Using slave_id  = [LWDT1Z2][0m
+[1;31mE (135567) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (135570) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (135575) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (135580) SERVER_TASK: HTTP GET failed[0m
+[0;32mI (137370) esp_netif_handlers: sta ip: 192.168.29.119, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (137371) WIFI: Got IP: 192.168.29.119[0m
+[0;32mI (140083) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (140083) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (140083) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (140084) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (140100) wifi:<ba-add>idx:0 (ifx:0, ec:75:0c:8d:26:4a), tid:0, ssn:3, winSize:64[0m
+[0;32mI (140547) wifi:<ba-add>idx:1 (ifx:0, ec:75:0c:8d:26:4a), tid:1, ssn:1, winSize:64[0m
+[0;32mI (140620) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (140621) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (140628) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (140674) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (142136) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (142136) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (142136) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (142137) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (142228) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (142229) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (142236) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (142275) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (146745) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (146745) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (146745) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (146746) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (146820) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (146821) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (146828) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (146876) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (148337) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (148337) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (148337) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (148338) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (148423) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (148424) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (148431) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (148477) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (152939) SERVER_TASK: Polling slave 1: LWDT1Z1[0m
+[0;32mI (152939) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (152939) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (152940) SERVER: Using slave_id  = [LWDT1Z1][0m
+[0;32mI (153177) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (153178) SERVER_TASK: Extracted command: 1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (153185) SERVER_TASK: LoRa command queued: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (153228) LORA_TASK: Transmitting: $M*A*1*1*0*02:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (154693) SERVER_TASK: Polling slave 2: LWDT1Z2[0m
+[0;32mI (154693) SERVER: Using device_id = [LWDT1][0m
+[0;32mI (154693) SERVER: Using token_id  = [LWTT1][0m
+[0;32mI (154694) SERVER: Using slave_id  = [LWDT1Z2][0m
+[0;32mI (154807) SERVER_TASK: Server response: <html>[0m
+<body>
+#*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1*
+</body>
+</html>
+[0;32mI (154807) SERVER_TASK: Extracted command: 1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1[0m
+[0;32mI (154815) SERVER_TASK: LoRa command queued: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m
+[0;32mI (154829) LORA_TASK: Transmitting: $M*B*1*1*0*00:00:00*2*1*3*1*4*1*5*1*6*1*7*1*8*1#[0m

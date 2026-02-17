@@ -1,0 +1,24 @@
+Command: ninja all
+[1/15] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/system_init.c.obj
+[2/15] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+[3/15] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\ESP32_FreeRtos_Lora\esp32_lora_valve-main\build\bootloader\esp-idf\esptool_py && C:\Espressif\tools\python\v5.5.2\venv\Scripts\python.exe C:/esp/v5.5.2/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 C:/ESP32_FreeRtos_Lora/esp32_lora_valve-main/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5e80 bytes. 0x1180 bytes (16%) free.
+[4/15] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/state_manager.c.obj
+[5/15] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/lora_task.c.obj
+[6/15] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/button_task.c.obj
+[7/15] No install step for 'bootloader'
+[8/15] Completed 'bootloader'
+[9/15] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/server_task.c.obj
+[10/15] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/wifi_task.c.obj
+[11/15] Linking C static library esp-idf\main\libmain.a
+[12/15] Generating esp-idf/esp_system/ld/sections.ld
+[13/15] Linking CXX executable esp32_lora_valve.elf
+[14/15] Generating binary image from built executable
+esptool.py v4.12.dev1
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated C:/ESP32_FreeRtos_Lora/esp32_lora_valve-main/build/esp32_lora_valve.bin
+[15/15] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\ESP32_FreeRtos_Lora\esp32_lora_valve-main\build\esp-idf\esptool_py && C:\Espressif\tools\python\v5.5.2\venv\Scripts\python.exe C:/esp/v5.5.2/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/ESP32_FreeRtos_Lora/esp32_lora_valve-main/build/partition_table/partition-table.bin C:/ESP32_FreeRtos_Lora/esp32_lora_valve-main/build/esp32_lora_valve.bin"
+esp32_lora_valve.bin binary size 0xe6110 bytes. Smallest app partition is 0x200000 bytes. 0x119ef0 bytes (55%) free.

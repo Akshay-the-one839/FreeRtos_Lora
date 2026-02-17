@@ -1,0 +1,2 @@
+source C:/ESP32_FreeRtos_Lora/esp32_lora_valve-main/build/bootloader/gdbinit/symbols
+source C:/ESP32_FreeRtos_Lora/esp32_lora_valve-main/build/bootloader/gdbinit/connect
